@@ -36,7 +36,7 @@ const ShareBar = ({ mensaje }) => {
           Copiar URL
         </Button>
       </div>
-      <p className={styles.aviso}>
+      <p className={styles.aviso} aria-live="polite">
         {aviso}
       </p>
     </section>
