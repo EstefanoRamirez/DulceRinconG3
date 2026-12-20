@@ -6,7 +6,7 @@ const Resumen = ({ puertas, abiertas, onReiniciar }) => {
 
   return (
     <div className={styles.resumen}>
-      <p className={styles.contador}>
+      <p className={styles.contador} aria-live="polite">
         Has abierto {abiertasLista.length} de {puertas.length} puertas
       </p>
       {abiertasLista.length > 0 ? (

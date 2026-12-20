@@ -7,7 +7,8 @@ const Filtro = ({ opciones, activo, onCambiar }) => {
         <button
           key={opcion.id}
           type="button"
-          className={`${styles.opcion} ${activo === opcion.id ? styles.activa : ""}`}
+          className={styles.opcion}
+          aria-pressed={activo === opcion.id}
           onClick={() => onCambiar(opcion.id)}
         >
           {opcion.etiqueta}

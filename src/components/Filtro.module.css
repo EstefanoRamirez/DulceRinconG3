@@ -21,8 +21,7 @@
   background: var(--rosa-fuerte);
 }
 
-.opcion[aria-pressed="true"],
-.activa {
+.opcion[aria-pressed="true"] {
   background: var(--vino);
   color: var(--crema);
 }
