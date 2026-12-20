@@ -1,8 +1,16 @@
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import Button from "./Button";
 import styles from "./DoorModal.module.css";
 
 const DoorModal = ({ puerta, total, imagen, imagenAlt, onCerrar, onAnterior, onSiguiente }) => {
+  const botonCerrar = useRef(null);
+
+  useEffect(() => {
+    const previo = document.activeElement;
+    botonCerrar.current.focus();
+    return () => previo?.focus();
+  }, []);
+
   useEffect(() => {
     const alPulsar = (evento) => {
       if (evento.key === "Escape") {
@@ -30,7 +38,12 @@ const DoorModal = ({ puerta, total, imagen, imagenAlt, onCerrar, onAnterior, onS
       >
         <div className={styles.cabecera}>
           <p className={styles.etiqueta}>Tu sorpresa del día</p>
-          <button type="button" className={styles.cerrar} onClick={onCerrar}>
+          <button
+            ref={botonCerrar}
+            type="button"
+            className={styles.cerrar}
+            onClick={onCerrar}
+          >
             Cerrar <span aria-hidden="true">×</span>
           </button>
         </div>
