@@ -2,7 +2,7 @@ import styles from "./Footer.module.css";
 
 const Footer = () => {
   return (
-    <div className={styles.footer}>
+    <footer className={styles.footer}>
       <p className={styles.marca}>Dulce Rincón</p>
       <div className={styles.textos}>
         <p>Cada día, una sorpresa artesanal te espera en Dulce Rincón.</p>
@@ -10,7 +10,7 @@ const Footer = () => {
           © 2026 Dulce Rincón · Recompensas de ejemplo · Pastelería artesanal
         </p>
       </div>
-    </div>
+    </footer>
   );
 };
 
