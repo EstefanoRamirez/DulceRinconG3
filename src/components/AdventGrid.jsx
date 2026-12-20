@@ -7,17 +7,17 @@ const AdventGrid = ({ puertas, abiertas, onAbrir }) => {
   }
 
   return (
-    <div className={styles.rejilla}>
+    <ul className={styles.rejilla}>
       {puertas.map((puerta) => (
-        <div key={puerta.id} className={styles.celda}>
+        <li key={puerta.id} className={styles.celda}>
           <Door
             puerta={puerta}
             abierta={abiertas.includes(puerta.id)}
             onAbrir={onAbrir}
           />
-        </div>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 };
 
