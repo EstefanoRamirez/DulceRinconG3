@@ -1,7 +1,18 @@
+import { useEffect } from "react";
 import Button from "./Button";
 import styles from "./DoorModal.module.css";
 
 const DoorModal = ({ puerta, total, imagen, imagenAlt, onCerrar, onAnterior, onSiguiente }) => {
+  useEffect(() => {
+    const alPulsar = (evento) => {
+      if (evento.key === "Escape") {
+        onCerrar();
+      }
+    };
+    document.addEventListener("keydown", alPulsar);
+    return () => document.removeEventListener("keydown", alPulsar);
+  }, [onCerrar]);
+
   return (
     <div
       className={styles.fondo}
