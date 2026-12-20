@@ -88,14 +88,15 @@ Cada integrante revisa **sus** componentes, en su propia tabla. «Antes» es lo 
 
 | # | Criterio | Componente | Antes | Después (commit) |
 |---|---|---|---|---|
-| 1 | Nombres: PascalCase del negocio, no el nombre de la capa (`Frame23`) | | | |
-| 2 | Props: el nombre del dato o un objeto | | | |
-| 3 | Pureza: los datos llegan por props | | | |
-| 4 | Contenedores y listas: `children`; listas con `map` y `key` estable | | | |
-| 5 | Semántica: `header`, `main`, `section`, `article`, `button` | | | |
-| 6 | ARIA e imágenes: `alt`, nombre accesible, `id` con `useId`, botones repetidos con nombre propio, `aria-pressed` | | | |
-| 7 | Estado y efectos: en su dueño, reemplazado y no mutado; lo que se calcula no se guarda; efectos con dependencias y limpieza | | | |
-| 8 | Archivos: un componente por archivo, rutas con `./`, datos en `src/data/`, un `.module.css` por componente | | | |
+| 1 | Nombres: PascalCase del negocio, no el nombre de la capa (`Frame23`) | `Filtro`, `Resumen` | `const Filtro`, `const Resumen` | Sin cambios |
+| 2 | Props: el nombre del dato o un objeto | `Filtro`, `Resumen` | `{ opciones, activo, onCambiar }`, `{ puertas, abiertas, onReiniciar }` | Sin cambios |
+| 3 | Pureza: los datos llegan por props | `Filtro`, `Resumen` | Los datos llegan por props y no se modifican | Sin cambios |
+| 4 | Contenedores y listas: `children`; listas con `map` y `key` estable | `Filtro`, `Resumen` | `key={opcion.id}`, `key={puerta.id}` | Sin cambios |
+| 5 | Semántica: `header`, `main`, `section`, `article`, `button` | `Filtro`, `Resumen` | `<button type="button">`, `<ul>` y `<li>` | Sin cambios |
+| 6 | ARIA e imágenes: `alt`, nombre accesible, `id` con `useId`, botones repetidos con nombre propio, `aria-pressed` | `Filtro` | ``className={`${styles.opcion} ${activo === opcion.id ? styles.activa : ""}`}`` | `aria-pressed={activo === opcion.id}` (ce2f90a); se quita `.activa` (f1452c5) |
+| 6 | ARIA e imágenes: el contador se anuncia al cambiar | `Resumen` | `<p className={styles.contador}>` | `<p className={styles.contador} aria-live="polite">` (3fc41f1) |
+| 7 | Estado y efectos: en su dueño, reemplazado y no mutado; lo que se calcula no se guarda; efectos con dependencias y limpieza | `Filtro`, `Resumen` | Sin estado propio; `abiertasLista` se calcula, no se guarda | Sin cambios |
+| 8 | Archivos: un componente por archivo, rutas con `./`, datos en `src/data/`, un `.module.css` por componente | `Filtro`, `Resumen` | Un componente y un `.module.css` cada uno; rutas con `./` | Sin cambios |
 
 ### Estefano Ramirez (DoorModal, CampaignTitle, Countdown, Button)
 
