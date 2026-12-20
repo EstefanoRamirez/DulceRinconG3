@@ -11,7 +11,11 @@ const CampaignTitle = ({ campana }) => {
         <p className={styles.subtitulo}>{campana.subtitulo}</p>
         <p className={styles.nota}>{campana.nota}</p>
       </div>
-      <img className={styles.imagen} src={campana.imagen} />
+      <img
+        className={styles.imagen}
+        src={campana.imagen}
+        alt={campana.imagenAlt}
+      />
     </section>
   );
 };
