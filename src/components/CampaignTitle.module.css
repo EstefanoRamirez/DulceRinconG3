@@ -1,0 +1,44 @@
+.portada {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: var(--espacio-l);
+}
+
+.texto {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-m);
+}
+
+.etiqueta,
+.nota {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vino);
+}
+
+.titulo {
+  font-size: clamp(2.25rem, 6vw, 3.5rem);
+  line-height: 1.1;
+}
+
+.subtitulo {
+  color: var(--texto-suave);
+}
+
+.imagen {
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  border-radius: var(--radio);
+  border: 2px solid var(--vino);
+}
+
+@media (min-width: 768px) {
+  .portada {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}

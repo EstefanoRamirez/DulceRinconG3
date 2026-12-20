@@ -1,0 +1,28 @@
+.contador {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: var(--espacio-s) var(--espacio-l);
+  padding: var(--espacio-m) var(--espacio-l);
+  background: var(--vino);
+  border-radius: var(--radio);
+  color: var(--crema);
+}
+
+.texto {
+  font-size: 1.1rem;
+}
+
+.numero {
+  font-family: var(--fuente-titulo);
+  font-size: 2.25rem;
+  font-weight: 500;
+}
+
+.fecha {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--crema);
+}

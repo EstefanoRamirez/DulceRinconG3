@@ -1,0 +1,39 @@
+.rejilla {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-m);
+}
+
+.celda {
+  display: flex;
+}
+
+.vacio {
+  padding: var(--espacio-l);
+  text-align: center;
+  background: var(--crema);
+  border: 2px solid var(--vino);
+  border-radius: var(--radio);
+  color: var(--vino);
+}
+
+@media (min-width: 560px) {
+  .rejilla {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .rejilla {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .rejilla {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}

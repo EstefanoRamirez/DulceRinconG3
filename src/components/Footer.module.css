@@ -1,0 +1,31 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-m) var(--espacio-xl);
+  padding: var(--espacio-l) max(var(--espacio-m), calc((100% - var(--ancho-max)) / 2));
+  background: var(--vino);
+  color: var(--crema);
+}
+
+.footer :focus-visible {
+  outline-color: var(--crema);
+}
+
+.marca {
+  font-family: var(--fuente-titulo);
+  font-size: 1.5rem;
+}
+
+.textos {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.legal {
+  font-size: 0.75rem;
+  opacity: 0.9;
+}

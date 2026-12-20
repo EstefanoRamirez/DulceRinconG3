@@ -1,0 +1,28 @@
+.filtro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-s);
+}
+
+.opcion {
+  min-height: 44px;
+  padding: 0 var(--espacio-m);
+  border: 2px solid var(--vino);
+  border-radius: var(--radio-pildora);
+  background: transparent;
+  color: var(--vino);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.opcion:hover {
+  background: var(--rosa-fuerte);
+}
+
+.opcion[aria-pressed="true"],
+.activa {
+  background: var(--vino);
+  color: var(--crema);
+}

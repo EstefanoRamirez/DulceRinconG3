@@ -17,8 +17,8 @@
   --espacio-l: 24px;
   --espacio-xl: 48px;
 
-  --radio: 12px;
-  --radio-pildora: 999px;
+  --radio: 0;
+  --radio-pildora: 0;
   --ancho-max: 1120px;
 }
 

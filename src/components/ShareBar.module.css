@@ -1,0 +1,29 @@
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-s) var(--espacio-m);
+  padding-top: var(--espacio-m);
+  border-top: 1px solid var(--vino);
+}
+
+.mensaje {
+  color: var(--texto);
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-s);
+}
+
+.aviso {
+  flex-basis: 100%;
+  font-size: 0.875rem;
+  color: var(--vino);
+}
+
+.aviso:empty {
+  margin-top: calc(-1 * var(--espacio-s));
+}

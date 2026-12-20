@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espacio-s) var(--espacio-l);
+  max-width: var(--ancho-max);
+  margin: 0 auto;
+  padding: var(--espacio-m);
+  border-bottom: 2px solid var(--vino);
+}
+
+.marca {
+  font-family: var(--fuente-titulo);
+  font-size: 1.5rem;
+  color: var(--vino);
+  text-decoration: none;
+}
+
+.eslogan,
+.lema {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+}

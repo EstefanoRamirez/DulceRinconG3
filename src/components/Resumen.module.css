@@ -1,0 +1,42 @@
+.resumen {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--espacio-m);
+  padding: var(--espacio-l);
+  background: var(--crema);
+  border: 2px solid var(--vino);
+  border-radius: var(--radio);
+}
+
+.contador {
+  font-weight: 600;
+  color: var(--vino);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--espacio-s);
+}
+
+.item {
+  display: flex;
+  gap: var(--espacio-s);
+  padding: var(--espacio-s) var(--espacio-m);
+  background: var(--rosa);
+  border-radius: var(--radio);
+}
+
+.dia {
+  font-weight: 600;
+  color: var(--vino);
+}
+
+.vacio {
+  color: var(--texto-suave);
+}

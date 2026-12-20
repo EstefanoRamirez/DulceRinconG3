@@ -1,0 +1,29 @@
+.boton {
+  min-height: 44px;
+  padding: 0 var(--espacio-l);
+  border-radius: var(--radio-pildora);
+  border: 2px solid var(--vino);
+  font-weight: 700;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background 0.15s, color 0.15s;
+}
+
+.primario {
+  background: var(--vino);
+  color: var(--crema);
+}
+
+.primario:hover {
+  background: var(--vino-medio);
+}
+
+.secundario {
+  background: transparent;
+  color: var(--vino);
+}
+
+.secundario:hover {
+  background: var(--rosa-fuerte);
+}

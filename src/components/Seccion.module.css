@@ -1,0 +1,9 @@
+.seccion {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-m);
+}
+
+.titulo {
+  font-size: 1.75rem;
+}
